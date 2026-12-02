@@ -1,5 +1,6 @@
 package com.sericulture.masterdata.model.entity;
 
+import com.sericulture.masterdata.configaudit.ConfigAudited;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.Size;
 import lombok.AllArgsConstructor;
@@ -9,6 +10,7 @@ import lombok.Setter;
 
 import java.io.Serializable;
 
+@ConfigAudited(value = "Component", permission = "Admin_Master_Service_Component")
 @Entity
 @AllArgsConstructor
 @NoArgsConstructor

@@ -1,10 +1,12 @@
 package com.sericulture.masterdata.model.entity;
 
+import com.sericulture.masterdata.configaudit.ConfigAudited;
 import jakarta.persistence.*;
 import lombok.*;
 
 import java.math.BigDecimal;
 
+@ConfigAudited(value = "ARM Calculation", permission = "Admin_Master_Service_Calculation_ARM")
 @Entity
 @Table(name = "arm_calculation")
 @Getter

@@ -1,5 +1,6 @@
 package com.sericulture.masterdata.model.entity;
 
+import com.sericulture.masterdata.configaudit.ConfigAudited;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -8,6 +9,7 @@ import lombok.Setter;
 
 import java.io.Serializable;
 
+@ConfigAudited(value = "Configure PMKSY Amount", permission = "Admin_Master_Service_Calculation_PMKSY")
 @Entity
 @AllArgsConstructor
 @NoArgsConstructor

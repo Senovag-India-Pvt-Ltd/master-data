@@ -1,5 +1,6 @@
 package com.sericulture.masterdata.model.entity;
 
+import com.sericulture.masterdata.configaudit.ConfigAudited;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.Size;
 import lombok.AllArgsConstructor;
@@ -10,6 +11,7 @@ import lombok.Setter;
 import java.io.Serializable;
 import java.util.Date;
 
+@ConfigAudited(value = "Scheme Quota", permission = "Admin_Master_Service_Scheme_Quota")
 @Entity
 @AllArgsConstructor
 @NoArgsConstructor
